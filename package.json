@@ -1,0 +1,1 @@
+{"description":"Tienda de MoontopiaSMP: rangos, kits y keys con dinero del juego y puntos de misiones","engines":{"node":">=18"},"main":"server.js","name":"moontopia-web","private":true,"scripts":{"check":"node --check server.js","start":"node server.js"},"version":"1.0.0"}

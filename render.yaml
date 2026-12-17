@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: moontopia-web
+    env: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: MC_API_SECRET
+        generateValue: true
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATA_FILE
+        value: /tmp/moontopia-data.json

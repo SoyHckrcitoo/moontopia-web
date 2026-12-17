@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoontopiaSMP — Tienda</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <div class="logo">🌙 Moontopia<span>SMP</span></div>
+  <div id="cuenta"></div>
+</header>
+<main>
+  <section class="hero">
+    <h1>Tienda del servidor</h1>
+    <p>Rangos, kits y llaves pagando con <b>dinero del juego</b> o con <b>puntos de misiones</b>. Nada de dinero real.</p>
+    <p class="ip">Entra en Minecraft: <code>MoontopiaSMP.aternos.me:43691</code> · escribe <code>/web</code> para vincular tu cuenta</p>
+  </section>
+
+  <section id="vincular" class="card">
+    <h2>Vincula tu cuenta</h2>
+    <p>En el juego escribe <code>/web</code>, te dará un código de 6 letras que caduca en 10 minutos. Ponlo aquí:</p>
+    <form id="form-link">
+      <input id="player" placeholder="Tu nombre en Minecraft" maxlength="16" required>
+      <input id="codigo" placeholder="Código" maxlength="6" required style="text-transform:uppercase">
+      <button>Vincular</button>
+    </form>
+    <p id="link-msg" class="msg"></p>
+  </section>
+
+  <section id="mis-compras" class="card" hidden>
+    <h2>Mis compras</h2><div id="orders"></div>
+  </section>
+
+  <nav class="tabs">
+    <button data-t="rango" class="on">Rangos</button>
+    <button data-t="kit">Kits</button>
+    <button data-t="key">Llaves</button>
+  </nav>
+  <section id="grid"></section>
+  <p class="nota">Al comprar te doy un código: en el juego escribe <code>/canje CODIGO</code> y ahí se te cobra, se te entrega y sale anunciado en el chat. Si no te llega el saldo, no se cobra nada.</p>
+</main>
+<footer>Hecho por SoyHckrcitoo · <a href="https://www.youtube.com/@SoyHckrcitoo">YouTube @SoyHckrcitoo</a></footer>
+<div id="modal" hidden><div class="modal-box" id="modal-box"></div></div>
+<script src="app.js"></script>
+</body></html>
